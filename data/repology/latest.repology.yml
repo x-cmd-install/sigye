@@ -27,7 +27,7 @@
   binname: sigye
   visiblename: deskutils/sigye
   version: 0.7.0
-  origversion: null
+  origversion: 0.7.0_1
   status: newest
   summary: Terminal clock with ASCII art fonts and productivity timers
   maintainers:
