@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:f4edc14eb4cdc0db36921a0f7bffaaccd610c52ffa60001e735a766e4d48d83e",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-17T06:52:05Z",
       "updated_at": "2026-11-17T06:52:05Z",
       "browser_download_url": "https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-aarch64-apple-darwin.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1505518,
       "digest": "sha256:b5dff0a371ceec970cb2d4d50ecffd0d8ce1e0d74319fd908755fd1346b4eb83",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-11-17T06:52:05Z",
       "updated_at": "2026-11-17T06:52:05Z",
       "browser_download_url": "https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1884175,
       "digest": "sha256:08de28e43a07ad26b38a30eda70eba4a4aec38ffee0165302821a9aa12ecab55",
-      "download_count": 144,
+      "download_count": 146,
       "created_at": "2026-11-17T06:51:46Z",
       "updated_at": "2026-11-17T06:51:46Z",
       "browser_download_url": "https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-aarch64-unknown-linux-gnu.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:75a0b8cf78e6eb19e99f7b1af6c9e3af51accaa0c24b064aab170b6fdec57431",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-17T06:51:41Z",
       "updated_at": "2026-11-17T06:51:41Z",
       "browser_download_url": "https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-x86_64-apple-darwin.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1966942,
       "digest": "sha256:1e5dd69d63283e849a24370a93acd92c8f1622f07e300312d4a2afe246ce4557",
-      "download_count": 108,
+      "download_count": 109,
       "created_at": "2026-11-17T06:50:55Z",
       "updated_at": "2026-11-17T06:50:55Z",
       "browser_download_url": "https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-x86_64-unknown-linux-gnu.tar.gz"
