@@ -46,12 +46,12 @@ Total: **9,120** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 12 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-19 | 1 | 17 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-19 | 1 | 18 | 0 | 0 | 0 | 28 |
-| last180d | 2026-06-21 | 3 | 24 | 0 | 2 | 0 | 52 |
-| 360d | 2025-12-23 | 13 | 51 | 0 | 8 | 0 | 127 |
-| last720d | 2024-12-28 | 14 | 57 | 0 | 8 | 0 | 196 |
+| 30d | 2026-11-19 | 0 | 9 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-20 | 1 | 17 | 0 | 0 | 0 | 27 |
+| 90d | 2026-09-20 | 1 | 18 | 0 | 0 | 0 | 28 |
+| last180d | 2026-06-22 | 3 | 24 | 0 | 2 | 0 | 52 |
+| 360d | 2025-12-24 | 12 | 51 | 0 | 8 | 0 | 127 |
+| last720d | 2024-12-29 | 14 | 57 | 0 | 8 | 0 | 196 |
 
 ## Release assets
 
@@ -70,10 +70,6 @@ Total: **9,120** lines of code across **44** files in the top 5 languages.
 | [sigye-x86_64-unknown-linux-musl.sha256](https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-x86_64-unknown-linux-musl.sha256) | 105 B | `native/linux/x64/musl` |
 | [sigye-x86_64-unknown-linux-musl.tar.gz](https://github.com/am2rican5/sigye/releases/download/v0.7.0/sigye-x86_64-unknown-linux-musl.tar.gz) | 2.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/sigye). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for sigye lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sigye` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +79,4 @@ Install metadata for sigye lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:33:06Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:27:20Z._
