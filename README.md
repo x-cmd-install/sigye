@@ -31,7 +31,7 @@ Total: **9,120** lines of code across **44** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-11-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-30
 - **Assets in release**: 12
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **9,120** lines of code across **44** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 57 · **Open PRs**: 2 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 196
+- **Releases**: 14 · **Merged PRs**: 58 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 0 · **Commits**: 198
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 2 | 0 | 0 | 3 |
-| last60d | 2026-10-31 | 1 | 16 | 2 | 0 | 0 | 26 |
-| 90d | 2026-10-01 | 1 | 18 | 2 | 0 | 0 | 28 |
-| last180d | 2026-07-03 | 2 | 22 | 2 | 2 | 0 | 46 |
-| 360d | 2026-01-04 | 10 | 50 | 2 | 8 | 0 | 110 |
-| last720d | 2025-01-09 | 14 | 57 | 2 | 8 | 0 | 196 |
+| 30d | 2026-12-01 | 0 | 5 | 1 | 0 | 0 | 4 |
+| last60d | 2026-11-01 | 1 | 17 | 1 | 0 | 0 | 27 |
+| 90d | 2026-10-02 | 1 | 19 | 1 | 0 | 0 | 29 |
+| last180d | 2026-07-04 | 2 | 23 | 1 | 2 | 0 | 47 |
+| 360d | 2026-01-05 | 10 | 51 | 1 | 8 | 0 | 111 |
+| last720d | 2025-01-10 | 14 | 58 | 1 | 8 | 0 | 198 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for sigye lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:31:55Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:33:18Z._
