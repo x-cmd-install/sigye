@@ -46,12 +46,12 @@ Total: **9,120** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 6 | 1 | 0 | 0 | 5 |
-| last60d | 2026-11-02 | 1 | 18 | 1 | 0 | 0 | 28 |
-| 90d | 2026-10-03 | 1 | 20 | 1 | 0 | 0 | 30 |
-| last180d | 2026-07-05 | 2 | 24 | 1 | 2 | 0 | 48 |
-| 360d | 2026-01-06 | 10 | 52 | 1 | 8 | 0 | 112 |
-| last720d | 2025-01-11 | 14 | 59 | 1 | 8 | 0 | 200 |
+| 30d | 2026-12-03 | 0 | 5 | 1 | 0 | 0 | 5 |
+| last60d | 2026-11-03 | 1 | 18 | 1 | 0 | 0 | 28 |
+| 90d | 2026-10-04 | 1 | 20 | 1 | 0 | 0 | 30 |
+| last180d | 2026-07-06 | 2 | 24 | 1 | 2 | 0 | 48 |
+| 360d | 2026-01-07 | 10 | 51 | 1 | 7 | 0 | 112 |
+| last720d | 2025-01-12 | 14 | 59 | 1 | 8 | 0 | 200 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for sigye lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:54:04Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:22:46Z._
